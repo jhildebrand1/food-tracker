@@ -1,0 +1,18 @@
+# Logs & builds
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Environment files (never commit keys or local overrides)
+.env
+.env.local
+.env.*.local
+
+# Editor & OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
